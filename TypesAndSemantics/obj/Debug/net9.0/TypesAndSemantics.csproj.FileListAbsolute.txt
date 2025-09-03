@@ -1,0 +1,14 @@
+D:\TypesAndSemantics\bin\Debug\net9.0\TypesAndSemantics.exe
+D:\TypesAndSemantics\bin\Debug\net9.0\TypesAndSemantics.deps.json
+D:\TypesAndSemantics\bin\Debug\net9.0\TypesAndSemantics.runtimeconfig.json
+D:\TypesAndSemantics\bin\Debug\net9.0\TypesAndSemantics.dll
+D:\TypesAndSemantics\bin\Debug\net9.0\TypesAndSemantics.pdb
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.GeneratedMSBuildEditorConfig.editorconfig
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.AssemblyInfoInputs.cache
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.AssemblyInfo.cs
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.csproj.CoreCompileInputs.cache
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.dll
+D:\TypesAndSemantics\obj\Debug\net9.0\refint\TypesAndSemantics.dll
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.pdb
+D:\TypesAndSemantics\obj\Debug\net9.0\TypesAndSemantics.genruntimeconfig.cache
+D:\TypesAndSemantics\obj\Debug\net9.0\ref\TypesAndSemantics.dll

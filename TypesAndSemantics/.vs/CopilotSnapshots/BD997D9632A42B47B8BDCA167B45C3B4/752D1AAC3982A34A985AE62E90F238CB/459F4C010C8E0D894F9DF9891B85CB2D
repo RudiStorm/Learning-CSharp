@@ -1,0 +1,70 @@
+﻿// Types and Semantics in C#
+// .NET 9, C# 13.0
+// This program demonstrates value types, reference types, immutability, records, and readonly structs.
+
+using System;
+
+// Value Type Example: Struct
+struct Point
+{
+    public int X;
+    public int Y;
+}
+
+// Reference Type Example: Class
+class Person
+{
+    public string Name;
+    public int Age;
+}
+
+// Immutable Record Example
+// Records are reference types but provide built-in immutability and value-based equality
+public record Book(string Title, string Author);
+
+// Readonly Struct Example
+readonly struct ImmutablePoint
+{
+    public int X { get; }
+    public int Y { get; }
+    public ImmutablePoint(int x, int y)
+    {
+        X = x;
+        Y = y;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        // Value Type: Struct
+        Point a = new Point { X = 1, Y = 2 };
+        Point b = a; // Value copy
+        b.X = 42;
+        Console.WriteLine($"Struct: a.X={a.X}, b.X={b.X} (b is a copy, changing b does not affect a)");
+
+        // Reference Type: Class
+        Person p1 = new Person { Name = "Alice", Age = 30 };
+        Person p2 = p1; // Reference copy
+        p2.Name = "Bob";
+        Console.WriteLine($"Class: p1.Name={p1.Name}, p2.Name={p2.Name} (p1 and p2 refer to the same object)");
+
+        // Immutability with Records
+        Book book1 = new Book("C# in Depth", "Jon Skeet");
+        Book book2 = book1 with { Title = "C# 13.0 Essentials" }; // 'with' creates a new record
+        Console.WriteLine($"Record: book1.Title={book1.Title}, book2.Title={book2.Title} (records are immutable)");
+
+        // Readonly Struct
+        ImmutablePoint ip1 = new ImmutablePoint(3, 4);
+        // ip1.X = 10; // Compile error: property has no setter
+        Console.WriteLine($"Readonly struct: ip1.X={ip1.X}, ip1.Y={ip1.Y} (cannot modify after creation)");
+
+        // Summary
+        Console.WriteLine("\nSummary:");
+        Console.WriteLine("- Value types (structs) are copied by value.");
+        Console.WriteLine("- Reference types (classes) are copied by reference.");
+        Console.WriteLine("- Records are reference types with value-based equality and immutability.");
+        Console.WriteLine("- Readonly structs are value types that cannot be modified after creation.");
+    }
+}
